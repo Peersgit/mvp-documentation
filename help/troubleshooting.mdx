@@ -1,0 +1,292 @@
+---
+title: "Troubleshooting Common Issues — Murdoch's Vendor Portal"
+sidebarTitle: "Troubleshooting"
+description: "Step-by-step guidance for resolving the most common issues vendors encounter in the Murdoch's Vendor Portal, from login problems to product submission errors."
+---
+
+This guide walks you through solutions for the most common technical and workflow issues vendors encounter in the Murdoch's Vendor Portal. Work through the steps for your specific issue — most problems can be resolved quickly without contacting support. If a solution here doesn't resolve your issue, reach out to your Murdoch's vendor representative.
+
+<Tip>
+  For the best experience, use **Google Chrome** or **Microsoft Edge** (latest versions) when accessing the Vendor Portal. Other browsers may encounter layout or functionality issues. Make sure your browser is up to date before troubleshooting any portal problem.
+</Tip>
+
+## Login & Access Issues
+
+<AccordionGroup>
+  <Accordion title="I can't log in — wrong password or account locked">
+    <Steps>
+      <Step title="Check your credentials">
+        Confirm you are entering the email address you used when your account was created. Passwords are case-sensitive — make sure Caps Lock is off.
+      </Step>
+      <Step title="Reset your password">
+        Click **Forgot Password?** on the login page, enter your email address, and follow the link in the reset email. The reset link is valid for **1 hour**.
+      </Step>
+      <Step title="Check for an account lockout">
+        After **5 consecutive failed login attempts**, the portal temporarily locks your account for 15 minutes as a security measure. Wait 15 minutes and try again, or use the password reset flow to unlock immediately.
+      </Step>
+      <Step title="Clear your browser cache">
+        An outdated cached session can occasionally prevent a successful login. Clear your browser cache and cookies, close the browser completely, and try again.
+      </Step>
+      <Step title="Contact your representative">
+        If none of the above steps work, contact your Murdoch's vendor representative. Provide your account email address and describe what happens when you attempt to log in.
+      </Step>
+    </Steps>
+
+    <Warning>
+      Do not create a new account to work around a login issue. Duplicate accounts cause delays and may result in your submissions being rejected. Always resolve access issues on your existing account.
+    </Warning>
+  </Accordion>
+
+  <Accordion title="My invitation link has expired">
+    Vendor Portal invitation links expire **72 hours** after they are sent. If you click the link and see an expiration message, you cannot reactivate the same link.
+
+    <Steps>
+      <Step title="Contact your Murdoch's representative">
+        Reach out to the Murdoch's vendor representative who initiated your onboarding and ask them to resend the invitation to your email address.
+      </Step>
+      <Step title="Check your email for the new invitation">
+        The new invitation arrives within a few minutes. Check your spam or junk folder if you don't see it in your inbox.
+      </Step>
+      <Step title="Accept the invitation promptly">
+        Click the new link and complete your account setup before it expires. Set your password, confirm your email, and log in to begin onboarding.
+      </Step>
+    </Steps>
+
+    <Note>
+      If you repeatedly miss the invitation window, ask your representative whether your company's email security settings might be delaying or blocking the emails. IT may need to allowlist the sender domain.
+    </Note>
+  </Accordion>
+
+  <Accordion title="I'm seeing an Access Denied error after logging in">
+    An **Access Denied** error after a successful login typically means one of the following:
+
+    - Your account has been created but not yet **activated** by Murdoch's. This is common immediately after accepting an invitation — activation may take up to one business day.
+    - Your user role does not have permission to access the page or section you're trying to reach.
+    - Your vendor account has been **placed on hold** pending additional review.
+
+    <Steps>
+      <Step title="Wait and try again">
+        If you just accepted your invitation, wait a few hours and log back in. Newly created accounts sometimes need a short period to fully activate.
+      </Step>
+      <Step title="Verify your role permissions">
+        Ask your company's primary account holder to confirm that your user role grants access to the section you need. They can adjust your permissions under **Company Settings → Users**.
+      </Step>
+      <Step title="Contact your representative">
+        If activation delays or a hold is causing the error, your Murdoch's representative can check the account status and resolve it on their end.
+      </Step>
+    </Steps>
+  </Accordion>
+</AccordionGroup>
+
+## Onboarding Issues
+
+<AccordionGroup>
+  <Accordion title="My onboarding form won't save or submit">
+    If clicking **Save Draft** or **Submit** produces no response or an error message, follow these steps:
+
+    <Steps>
+      <Step title="Look for validation errors">
+        Scroll through the form from the top. Fields with missing or invalid data are highlighted in **red** with an error message below them. Every required field must be filled before the form will save.
+      </Step>
+      <Step title="Check required fields in all sections">
+        Even if you filled out the current section, a required field in a previous section may be empty. Use the section navigation on the left to review each section individually.
+      </Step>
+      <Step title="Refresh and try again">
+        If all fields appear complete but the form still won't save, refresh the page. Your draft is automatically preserved — you won't lose data. Try saving again after the refresh.
+      </Step>
+      <Step title="Switch browsers">
+        Switch to **Chrome** or **Edge** if you're using a different browser. Certain form behaviors are not supported in Safari or older versions of Firefox.
+      </Step>
+      <Step title="Clear cache and retry">
+        Clear your browser cache and cookies, then log back in and attempt to save again.
+      </Step>
+    </Steps>
+
+    <Warning>
+      Do not use your browser's back button while filling out the onboarding form. Navigating away with the back button may cause unsaved data to be lost. Always use the section links within the portal to move between form sections.
+    </Warning>
+  </Accordion>
+
+  <Accordion title="My file upload is failing (W-9 or other documents)">
+    If a file fails to upload, check the following before trying again:
+
+    <Steps>
+      <Step title="Check the file format">
+        Documents such as your W-9 must be uploaded as **PDF** files. The portal will reject Word documents, image files, or other formats for document uploads.
+      </Step>
+      <Step title="Check the file size">
+        Uploaded files must be **under 10 MB**. If your PDF is larger, use a PDF compression tool to reduce the file size before uploading.
+      </Step>
+      <Step title="Ensure the file isn't password-protected">
+        Password-protected or encrypted PDFs cannot be processed by the portal. Remove password protection before uploading.
+      </Step>
+      <Step title="Rename the file">
+        Avoid special characters (such as `&`, `#`, `%`, or spaces) in the filename. Rename the file using only letters, numbers, hyphens, and underscores.
+      </Step>
+      <Step title="Try a different browser">
+        File upload dialogs can behave differently across browsers. Switch to **Chrome** or **Edge** and attempt the upload again.
+      </Step>
+    </Steps>
+
+    <Note>
+      If you are on a corporate network, your firewall or proxy may block file uploads to external sites. Try uploading from a personal network connection, or ask your IT team to allowlist the Vendor Portal domain.
+    </Note>
+  </Accordion>
+
+  <Accordion title="I'm seeing a Missing Required Information error when I try to submit">
+    This error appears when one or more sections of your onboarding profile are incomplete. The portal will not allow final submission until every required field and document is provided.
+
+    <Steps>
+      <Step title="Open the submission checklist">
+        On the final **Review & Submit** screen, click **View Checklist**. Incomplete sections are marked with a red indicator.
+      </Step>
+      <Step title="Navigate to each flagged section">
+        Click the name of each flagged section in the checklist to jump directly to it. Fill in any missing information and save before moving to the next section.
+      </Step>
+      <Step title="Confirm document uploads">
+        Ensure all required documents (including your W-9) show a green checkmark in the checklist. A document that was selected but not fully uploaded may still show as missing.
+      </Step>
+      <Step title="Return to Review & Submit">
+        Once all sections show as complete, return to the **Review & Submit** screen and click **Submit** again.
+      </Step>
+    </Steps>
+  </Accordion>
+</AccordionGroup>
+
+## Product Submission Issues
+
+<AccordionGroup>
+  <Accordion title="I'm getting a UPC already exists error">
+    This error means the UPC code you entered is already associated with another submission in the portal — either a prior submission of yours, or a duplicate entry.
+
+    <Steps>
+      <Step title="Search your existing submissions">
+        Go to **Products → My Submissions** and search for the UPC in question. If you already submitted a product with that UPC, you may be attempting to create a duplicate.
+      </Step>
+      <Step title="Check for data entry errors">
+        Confirm that the UPC you entered is correct. It's easy to accidentally transpose digits in a 12-digit UPC. Double-check the barcode on your physical product or packaging.
+      </Step>
+      <Step title="Verify the UPC is yours">
+        Every UPC must be registered to your company's GS1 prefix. Using a UPC assigned to another company is not permitted and will cause this error.
+      </Step>
+      <Step title="Contact your representative if the error persists">
+        If you are certain the UPC is correct and unique, contact your Murdoch's representative — there may be a system-level duplicate that requires manual resolution.
+      </Step>
+    </Steps>
+
+    <Warning>
+      Do not assign a new or different UPC to the same product just to work around this error. UPC codes must accurately and permanently identify each product SKU. Mismatched UPCs cause receiving and inventory issues at Murdoch's distribution centers.
+    </Warning>
+  </Accordion>
+
+  <Accordion title="My product image upload was rejected">
+    Image uploads are automatically validated when you select a file. If your image is rejected, check that it meets all of the following requirements:
+
+    - **Format:** JPG or PNG only (no WEBP, BMP, TIFF, or GIF)
+    - **File size:** Under **10 MB** per image
+    - **Minimum dimensions:** **800 × 800 pixels**
+    - **Aspect ratio:** Square (1:1) is strongly preferred; non-square images may be cropped
+    - **Content:** No watermarks, logos, or text overlaid on the image
+
+    <Steps>
+      <Step title="Check the file format">
+        Open the file on your computer to confirm it is a genuine JPG or PNG — some files are renamed with a `.jpg` extension but are actually a different format internally. Re-export from your image editing software in the correct format.
+      </Step>
+      <Step title="Check the dimensions and file size">
+        Use your operating system's image viewer or file properties to confirm the pixel dimensions and file size meet the requirements above.
+      </Step>
+      <Step title="Re-export and re-upload">
+        If the image doesn't meet specs, re-export it from your source file at the correct dimensions and within the file size limit, then try uploading again.
+      </Step>
+    </Steps>
+
+    <Tip>
+      For best results, submit images on a **white background** at **2000 × 2000 pixels**. This matches the display format used on Murdoch's website and reduces the chance of rejection or resizing artifacts.
+    </Tip>
+  </Accordion>
+
+  <Accordion title="My product has been stuck in Under Review for a long time">
+    Most product submissions are reviewed within **5–10 business days**. If your submission has been in **Under Review** status significantly longer than that, it may have been missed in the queue or require clarification from your buyer.
+
+    <Steps>
+      <Step title="Check the submission date">
+        Go to **Products → My Submissions** and confirm the date the product was submitted. If it's been fewer than 10 business days, allow additional time before escalating.
+      </Step>
+      <Step title="Verify your submission is complete">
+        Open the product record and make sure no fields show warnings or incomplete indicators. A technically incomplete submission can stall in review without triggering an automatic notification.
+      </Step>
+      <Step title="Contact your Murdoch's representative">
+        If the submission is complete and more than 10 business days have passed, contact your Murdoch's buyer or vendor representative directly. Provide the product name and submission date so they can locate it quickly in the review queue.
+      </Step>
+    </Steps>
+
+    <Note>
+      Do not withdraw and resubmit a product that is under review unless specifically instructed by your Murdoch's representative. Resubmitting resets the review timeline and can cause further delays.
+    </Note>
+  </Accordion>
+</AccordionGroup>
+
+## General Portal Issues
+
+<AccordionGroup>
+  <Accordion title="A page isn't loading or is showing an error">
+    <Steps>
+      <Step title="Refresh the page">
+        Press **F5** (or **Cmd + R** on Mac) to reload. Transient network errors often resolve with a simple refresh.
+      </Step>
+      <Step title="Clear your browser cache">
+        Outdated cached files can cause pages to display incorrectly or fail to load. Clear your browser's cache and cookies, then reload the page. In Chrome: **Settings → Privacy and Security → Clear Browsing Data**.
+      </Step>
+      <Step title="Try a different browser">
+        Switch to **Google Chrome** or **Microsoft Edge** if you are using Safari, Firefox, or another browser. The Vendor Portal is optimized for Chromium-based browsers.
+      </Step>
+      <Step title="Check your internet connection">
+        Make sure you have a stable internet connection. If you are on a VPN, try disconnecting from it and accessing the portal directly.
+      </Step>
+      <Step title="Try again later">
+        Occasional maintenance windows may cause brief unavailability. If the portal is completely unreachable, wait 15–30 minutes and try again. Your Murdoch's representative can confirm whether a maintenance event is in progress.
+      </Step>
+    </Steps>
+
+    <Tip>
+      Keep Chrome or Edge updated to the latest version. Outdated browsers are a common cause of unexpected portal behavior and layout issues.
+    </Tip>
+  </Accordion>
+
+  <Accordion title="I was logged out unexpectedly (session timeout)">
+    The Vendor Portal automatically ends your session after **30 minutes of inactivity** as a security measure. Any unsaved changes are lost when a session times out.
+
+    **To avoid losing work:**
+    - Click **Save Draft** regularly as you fill out forms — don't wait until a section is complete.
+    - If you need to step away from the portal, save your work first.
+    - Keep the portal tab active if you are actively working; idle time in other tabs still counts toward the timeout.
+
+    If you were timed out mid-session, log back in. Your most recently saved draft will be available where you left off.
+
+    <Warning>
+      The portal does not warn you before timing out. Make saving a habit, especially when filling out the onboarding form or creating product submissions.
+    </Warning>
+  </Accordion>
+
+  <Accordion title="My changes aren't being saved">
+    If you notice that edits to your profile, contacts, or product information aren't persisting after you navigate away, work through the following:
+
+    <Steps>
+      <Step title="Confirm you clicked Save">
+        Most sections in the portal require you to explicitly click a **Save** or **Save Changes** button. Navigating away from a section without saving will discard your edits. Return to the section and make your changes again, then click **Save** before leaving.
+      </Step>
+      <Step title="Check for validation errors">
+        The portal will not save a form that contains invalid data. Scroll through the section to see if any fields are highlighted in red. Fix the errors and click **Save** again.
+      </Step>
+      <Step title="Check your internet connection">
+        A dropped connection at the moment you click **Save** can silently fail. Confirm your connection is stable and try saving again.
+      </Step>
+      <Step title="Reload the page to verify">
+        After saving, reload the page to confirm the changes were written. If your edits are gone after a reload, the save did not complete successfully — try the steps above again.
+      </Step>
+      <Step title="Switch browsers">
+        If saves consistently fail in your current browser, switch to **Chrome** or **Edge** and try again.
+      </Step>
+    </Steps>
+  </Accordion>
+</AccordionGroup>

@@ -1,0 +1,84 @@
+{
+  "projectType": "saas",
+  "projectName": "Murdoch's Vendor Portal",
+  "projectDescription": "A self-service portal for Murdoch's vendors to complete onboarding, manage their company information, contacts, and addresses, and initiate product onboarding for hardgoods and softgoods.",
+  "theme": "almond",
+  "primaryColor": "#ef7025",
+  "lightColor": "#eec9bc",
+  "darkColor": "#4fa1ab",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Getting Started",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "introduction",
+              "getting-started/account-setup",
+              "getting-started/portal-overview"
+            ]
+          },
+          {
+            "group": "Vendor Onboarding",
+            "pages": [
+              "onboarding/start-onboarding",
+              "onboarding/company-information",
+              "onboarding/contacts",
+              "onboarding/addresses",
+              "onboarding/submit-review"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Managing Your Account",
+        "groups": [
+          {
+            "group": "Company Profile",
+            "pages": [
+              "account/edit-company-information",
+              "account/manage-contacts",
+              "account/manage-addresses"
+            ]
+          },
+          {
+            "group": "Product Onboarding",
+            "pages": [
+              "products/overview",
+              "products/hardgoods-onboarding",
+              "products/softgoods-onboarding",
+              "products/product-status"
+            ]
+          },
+          {
+            "group": "Help",
+            "pages": [
+              "help/faq",
+              "help/troubleshooting"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Vendor onboarding workflow with step-by-step guidance",
+    "Company information management (name, tax ID, banking, terms)",
+    "Contact management — add, edit, and remove vendor contacts",
+    "Address management — billing, shipping, and remittance addresses",
+    "Product onboarding for hardgoods (physical merchandise)",
+    "Product onboarding for softgoods (apparel and soft-line goods)",
+    "Onboarding status tracking and review submission",
+    "Profile editing after initial onboarding is complete"
+  ],
+  "publicApiSurface": [
+    "Vendor registration and account creation",
+    "Company profile: view and update vendor details",
+    "Contacts: add, edit, remove contacts with roles",
+    "Addresses: manage billing, shipping, and remittance addresses",
+    "Product onboarding: submit hardgoods product information",
+    "Product onboarding: submit softgoods product information",
+    "Onboarding status: track submission and approval state"
+  ]
+}

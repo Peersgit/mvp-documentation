@@ -1,0 +1,59 @@
+---
+title: "Contacts & Representatives"
+sidebarTitle: "Contacts"
+description: "Add the people at the vendor and assign each business function to at least one contact."
+---
+
+The Contacts page holds every person at the vendor who Murdoch's should be able to reach — sales reps, accounts payable, logistics, and more. Each required business function must be assigned to at least one contact.
+
+![Contacts & Representatives page showing two contact entries and a list of required functions on the right (Accounts Payable, Attributes / Images, Defectives, Logistics, Marketing, Overages/Shortages/Damages, Purchase Orders, Sales Representative)](/images/vendor_contacts.png)
+
+## What this page does
+
+- Stores the contact information for every person at the vendor Murdoch's may need to contact.
+- Maps business functions (for example, **Accounts Payable**) to specific contacts so notifications go to the right person.
+- Feeds the **Primary Contact** field on the [Vendor Details Overview](/employee/vendors/vendor-details-overview) header.
+
+**Who can edit:** Employees in the **Murdochs: Purchasing** group. See [Roles & Permissions](/employee/getting-started/roles-and-permissions).
+
+## Per-contact field reference
+
+| Field | Required | Notes |
+|---|---|---|
+| **First Name** | Yes | |
+| **Last Name** | Yes | |
+| **Job Title** | Yes | Free text. |
+| **Country** | No | Sets the phone dialing code prefix. |
+| **Phone** | Yes | Direct or main line for this person. |
+| **Ext.** | No | Phone extension. |
+| **Email** | Yes | Used for vendor-portal invitations and notifications sent by [Notify & Deactivate](/employee/vendors/notify-and-deactivate). |
+| **Primary / Secondary** | Choose one | **Primary** is displayed on the [Vendor Details Overview](/employee/vendors/vendor-details-overview) header. Only one contact can be **Primary**. |
+| **Function** | Yes | One or more tags from the required-functions list — see below. |
+
+## Required functions
+
+Every function on the right-hand panel must be assigned to at least one contact before the page can be saved. Available functions:
+
+- Accounts Payable
+- Attributes / Images
+- Defectives
+- Logistics
+- Marketing
+- Overages / Shortages / Damages
+- Purchase Orders
+- Sales Representative
+
+<Note>
+  A single contact can hold multiple functions. Assign all functions to the same person if the vendor is small — Murdoch's just needs to know who to email.
+</Note>
+
+## Common issues
+
+- **Save is disabled.** One or more required functions is unassigned. Look at the right-hand panel — every tag must be colored / filled.
+- **Vendor is not receiving PPL notifications.** The **Purchase Orders** or **Attributes / Images** function is not assigned to a contact with a valid email.
+- **Two people are marked Primary.** Only one Primary is allowed. Uncheck the extra one.
+
+## Related pages
+
+- [Vendor Details Overview](/employee/vendors/vendor-details-overview)
+- [Notify & Deactivate](/employee/vendors/notify-and-deactivate)

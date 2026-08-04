@@ -1,0 +1,37 @@
+---
+title: "Employee Login"
+sidebarTitle: "Employee Login"
+description: "How Murdoch's employees sign in to the SRM portal using ADFS single sign-on."
+---
+
+Murdoch's employees sign in to the Supplier Relationship Management (SRM) portal with their corporate ADFS account. There is no separate password to remember — your Windows / Microsoft 365 credentials are used automatically.
+
+## Where to sign in
+
+Employees use a different link on the login page than vendors do. Vendors sign in with the top form using their local email and password. **Employees do not use this form.**
+
+<Steps>
+  <Step title="Open the portal">
+    Navigate to the portal URL your team shares (typically bookmarked in your browser).
+  </Step>
+  <Step title="Click the Employee Login link">
+    Scroll to the bottom of the login page and click **Employee Login**. This starts the ADFS single sign-on flow.
+  </Step>
+  <Step title="Complete SSO">
+    If you are already signed in to Windows or Microsoft 365, you are logged in automatically. Otherwise, enter your Murdoch's email and password when prompted.
+  </Step>
+</Steps>
+
+<Note>
+  On your first sign-in, your user record is created automatically and your role groups are assigned based on your Active Directory membership. If the wrong groups are assigned, see [Roles & Permissions](/employee/getting-started/roles-and-permissions) and contact an administrator.
+</Note>
+
+## What happens after login
+
+Once authenticated, you are sent to the [Dashboard](/employee/getting-started/dashboard). What you see there depends on the role groups assigned to your account — see [Roles & Permissions](/employee/getting-started/roles-and-permissions) for the full list.
+
+## Common issues
+
+- **The "Employee Login" link takes you back to the login page.** Your account is not yet provisioned in Active Directory for this application. Contact IT.
+- **You are signed in but the dashboard tiles are missing.** Your account is authenticated but has no role groups. Contact an administrator to add you to the correct `Murdochs: <dept>` group.
+- **You are prompted for a password even though you are already signed in to Windows.** Your browser is not passing SSO credentials — try Microsoft Edge, or check that the portal URL is in your trusted intranet zone.

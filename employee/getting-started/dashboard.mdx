@@ -1,0 +1,98 @@
+---
+title: "Dashboard Tour"
+sidebarTitle: "Dashboard"
+description: "A guided tour of the employee dashboard and every workspace tab available after login."
+---
+
+The dashboard is your home base after signing in. Every major area of the portal is reachable from the tabs on the left sidebar.
+
+![Employee dashboard showing the Vendor Information tab with a list of vendors, plus the left-side navigation tabs](/images/dashboard.png)
+
+## Sidebar tabs
+
+The dashboard sidebar has five tabs. Each opens a workspace in the main content area on the right.
+
+<CardGroup cols={2}>
+  <Card title="Vendor Information" icon="truck" href="/employee/vendors/vendor-list">
+    Search, filter, and open any vendor record. Add new vendors or import existing ones from Dynamics.
+  </Card>
+  <Card title="Product Information" icon="box" href="#product-information-tab">
+    Enter the Hardgoods (PPL) and Softgoods portals to manage product onboarding projects.
+  </Card>
+  <Card title="Holiday Manager" icon="calendar" href="/employee/management/map-holiday-manager">
+    Create and manage MAP (Minimum Advertised Price) holidays for promotional windows.
+  </Card>
+  <Card title="Helpful Information" icon="circle-info" href="/employee/management/helpful-links">
+    Publish links and downloadable files that are visible to all vendors on their portal.
+  </Card>
+  <Card title="Notifications" icon="bell" href="/employee/management/notifications-inbox">
+    See vendor onboarding requests, PPL lifecycle events, and other actionable notifications.
+  </Card>
+</CardGroup>
+
+## Vendor Information tab (default)
+
+When you first sign in, the **Vendor Information** tab is selected. This shows the vendor list — the primary work surface for the purchasing team.
+
+Key controls on this screen:
+
+| Control | Purpose |
+|---|---|
+| **Search** | Filter the vendor list by name, Murdoch's Vendor ID, or brand. |
+| **Add Vendor** | Start the flow to create a new vendor stub — see [Onboarding a New Vendor](/employee/vendors/onboarding-a-new-vendor). |
+| **Import Vendor** | Pull an existing vendor record from Dynamics 365 F&O into SRM. |
+| **Status pill** | Shows whether the vendor record is **Active** or **Inactive**. |
+| **Row click** | Opens the [Vendor Details Overview](/employee/vendors/vendor-details-overview) page for that vendor. |
+
+## Product Information tab
+
+The Product Information tab shows the two portals used to manage product onboarding. Both portals share the same idea — a project that collects new product data from a vendor and eventually pushes it to Murdoch's downstream systems — but they follow different workflows and go to different destinations.
+
+![Product Information tab showing the Hardgoods Portal and Softgoods Portal tiles](/images/productInfo.png)
+
+<CardGroup cols={2}>
+  <Card title="Hardgoods Portal" icon="boxes-stacked" href="/employee/hardgoods/portal-overview">
+    PPLs (Product Portal Lists) for hardgoods items. Vendor → Specialist QA → Buyer → Import to Dynamics → Stocking Table → Complete.
+  </Card>
+  <Card title="Softgoods Portal" icon="shirt" href="/employee/softgoods/portal-overview">
+    Softgoods orders for apparel and softside items. Vendor (attribute grid) → Employee QA → Import to Pimberly → Complete.
+  </Card>
+</CardGroup>
+
+### Which portal do I use?
+
+| Product type | Portal | Import target |
+|---|---|---|
+| Hardgoods (tools, feed, tack, hardware, etc.) | [Hardgoods Portal](/employee/hardgoods/portal-overview) | Dynamics 365 F&O |
+| Softgoods (apparel, footwear, softside) | [Softgoods Portal](/employee/softgoods/portal-overview) | Pimberly |
+
+### Hardgoods process
+
+The full hardgoods workflow, in order:
+
+1. [Start a New PPL](/employee/hardgoods/start-a-new-ppl) — pick the vendor, contact, buyer, delivery date, and MPN list.
+2. [Vendor Collection](/employee/hardgoods/vendor-collection) — the vendor fills in cost, MSRP, MAP, weight, dimensions, images, and attributes.
+3. [Specialist QA](/employee/hardgoods/specialist-qa) — a specialist reviews the submission and either approves it or sends it back to the vendor.
+4. [Buyer Collection](/employee/hardgoods/buyer-collection) — the buyer sets brand, retail price, routing, UOM, and item status.
+5. [Import to Dynamics](/employee/hardgoods/import-to-dynamics) — finalized products are pushed to Dynamics 365 F&O.
+6. [Stocking Table](/employee/hardgoods/stocking-table) — set per-store min, max, stocked, and season code.
+7. [Completion & Reopening](/employee/hardgoods/completion-and-reopening) — the PPL is locked as complete.
+
+See the [Hardgoods Status Reference](/employee/hardgoods/status-reference) for the full state diagram.
+
+### Softgoods process
+
+The softgoods workflow is shorter and has no buyer step or stocking table:
+
+1. [Start a New Order](/employee/softgoods/start-a-new-order) — pick the vendor and contact.
+2. [Vendor Collection](/employee/softgoods/vendor-collection) — the vendor fills in the attribute grid (size × color variants).
+3. [Employee QA](/employee/softgoods/employee-qa) — an employee reviews and approves the submission.
+4. [Import to Pimberly](/employee/softgoods/import-to-pimberly) — products are streamed to Pimberly with per-product progress.
+5. [Completion](/employee/softgoods/completion) — the order is locked as complete.
+
+See the [Softgoods Status Reference](/employee/softgoods/status-reference) for how the employee and vendor status fields work together.
+
+## Related pages
+
+- [Employee Login](/employee/getting-started/login)
+- [Roles & Permissions](/employee/getting-started/roles-and-permissions)

@@ -1,0 +1,95 @@
+---
+title: "Onboarding a New Vendor"
+sidebarTitle: "New Vendor Onboarding"
+description: "End-to-end flow for creating, inviting, and approving a new vendor in SRM."
+---
+
+Bringing a new vendor into the portal is a multi-step process shared between a Murdoch's employee and the vendor themselves.
+
+## Overview
+
+<Steps>
+  <Step title="Employee creates the vendor stub">
+    Add the vendor to the system with just enough information to send an invitation.
+  </Step>
+  <Step title="Vendor is invited by email">
+    The vendor receives an invitation to create their portal login and finish the onboarding wizard.
+  </Step>
+  <Step title="Vendor completes the onboarding wizard">
+    The vendor fills in Company Information, Contacts, Addresses, and uploads required documents.
+  </Step>
+  <Step title="Employee reviews and approves">
+    A purchasing employee reviews the submission, requests changes if needed, and marks the vendor Active.
+  </Step>
+</Steps>
+
+## Step 1 — Create the vendor stub
+
+**Where:** [Vendor List](/employee/vendors/vendor-list) → click **Add Vendor**.
+
+**Who:** Employees in the **Murdochs: Purchasing** group.
+
+Provide the minimum required fields:
+
+| Field | Notes |
+|---|---|
+| **Company Name** | Legal name. This is what appears on the [Vendor List](/employee/vendors/vendor-list) immediately. |
+| **Primary Buyer** | The Murdoch's employee who owns this vendor relationship. Sets the **Primary Buyer** field on the [Vendor Details Overview](/employee/vendors/vendor-details-overview). |
+| **Invitation Email** | Where the invitation link is sent. Becomes the vendor's first portal user account. |
+
+<Note>
+  If the vendor already exists in Dynamics 365 F&O, use **Import Vendor** on the [Vendor List](/employee/vendors/vendor-list) instead. Importing skips the stub-creation step and links the existing Dynamics record.
+</Note>
+
+## Step 2 — Vendor receives the invitation
+
+The invitation email contains a one-time link that lets the vendor:
+
+- Set a password and complete their profile.
+- Sign in to the vendor portal.
+- Land on the onboarding wizard.
+
+If the invitation is not received or the link expires, re-send it from the [Vendor Details Overview](/employee/vendors/vendor-details-overview) → **Contacts** section.
+
+## Step 3 — Vendor completes the onboarding wizard
+
+The vendor walks through four sections on their portal:
+
+1. **Company Information** — matches the fields on [Company Profile](/employee/vendors/company-profile).
+2. **Contacts & Representatives** — matches [Contacts](/employee/vendors/contacts).
+3. **Locations & Addresses** — matches [Addresses](/employee/vendors/addresses).
+4. **Terms & Documents** — matches [Order Details](/employee/vendors/order-details), [Payment Terms](/employee/vendors/payment-terms), and [Documents](/employee/vendors/documents).
+
+The vendor cannot submit until every required field is filled and every required document is uploaded.
+
+## Step 4 — Employee review
+
+Once the vendor submits, an item appears in the [Notifications Inbox](/employee/management/notifications-inbox) under **Vendor Notifications**.
+
+<Steps>
+  <Step title="Open the submission">
+    Click through from the notification to the [Vendor Details Overview](/employee/vendors/vendor-details-overview).
+  </Step>
+  <Step title="Review each section">
+    Walk through [Company Profile](/employee/vendors/company-profile), [Contacts](/employee/vendors/contacts), [Addresses](/employee/vendors/addresses), and [Documents](/employee/vendors/documents). Confirm the values are complete and accurate.
+  </Step>
+  <Step title="Request changes if needed">
+    Use **Notify Vendor** in the Action Center to send back specific update requests — see [Notify & Deactivate](/employee/vendors/notify-and-deactivate).
+  </Step>
+  <Step title="Approve the vendor">
+    Set the vendor **Active**. The Status pill on the [Vendor Details Overview](/employee/vendors/vendor-details-overview) flips to green and the vendor becomes available in the "start a new PPL" flow — see [Start a New PPL](/employee/hardgoods/start-a-new-ppl).
+  </Step>
+</Steps>
+
+## Common issues
+
+- **Vendor never received the invitation.** Verify the email address on the stub and re-send.
+- **Vendor cannot submit — "required field missing" but the field looks filled.** Ask the vendor to save the section and refresh. Trailing whitespace and unsupported characters occasionally break validation.
+- **W-9 does not match Company Name.** Reject the submission and request a new W-9 that matches the legal name on [Company Profile](/employee/vendors/company-profile).
+
+## Related pages
+
+- [Vendor List](/employee/vendors/vendor-list)
+- [Vendor Details Overview](/employee/vendors/vendor-details-overview)
+- [Notifications Inbox](/employee/management/notifications-inbox)
+- [Notify & Deactivate](/employee/vendors/notify-and-deactivate)

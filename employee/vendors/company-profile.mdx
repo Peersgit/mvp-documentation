@@ -1,0 +1,51 @@
+---
+title: "Company Profile"
+sidebarTitle: "Company Profile"
+description: "Edit the vendor's legal name, brand, tax ID, and corporate address."
+---
+
+The Company Profile stores the vendor's identifying information — the fields that appear on contracts, W-9s, and Dynamics 365 F&O.
+
+![Company Profile page for Carhart showing Company Name, Brand, Federal Tax ID Type and value, and Corporate Office / HQ Address fields](/images/company_profile.png)
+
+## What this page does
+
+Captures the vendor's legal identity, tax registration, and headquarters address. The values here flow into Dynamics 365 when the vendor is created there.
+
+**Who can edit:** Employees in the **Murdochs: Purchasing** group. See [Roles & Permissions](/employee/getting-started/roles-and-permissions).
+
+## Field reference
+
+| Field | Required | Notes |
+|---|---|---|
+| **Company Name** | Yes | Legal name as it appears on the W-9. Displayed on the [Vendor Details Overview](/employee/vendors/vendor-details-overview) header. |
+| **Brand** | Yes | The primary brand associated with the vendor. If the vendor sells under multiple brands, list the primary one. |
+| **Federal Tax ID Type** | Yes | Options: **EIN** or **SSN**. Determines what W-9 format is expected on [Documents](/employee/vendors/documents). |
+| **Federal Tax ID** | Yes | The tax number itself. Format is validated based on the Type selection. |
+
+### Corporate Office / HQ Address
+
+| Field | Required | Notes |
+|---|---|---|
+| **Address** | Yes | Street line 1. |
+| **Apt / Unit Number** | No | Suite, floor, or unit. |
+| **City** | Yes | |
+| **State** | Yes | Two-letter US state code, or country-appropriate province. |
+| **ZIP** | Yes | Postal code. |
+| **Country** | Yes | Defaults to United States (+1). |
+| **Phone** | Yes | Main HQ line. |
+| **Website** | No | Public company URL. |
+
+<Warning>
+  Changes to **Company Name**, **Federal Tax ID Type**, or **Federal Tax ID** may require a new W-9 upload on the [Documents](/employee/vendors/documents) page.
+</Warning>
+
+## Saving
+
+Click **Save Changes** at the bottom of the form. The header on the [Vendor Details Overview](/employee/vendors/vendor-details-overview) updates immediately.
+
+## Related pages
+
+- [Vendor Details Overview](/employee/vendors/vendor-details-overview)
+- [Addresses](/employee/vendors/addresses)
+- [Documents](/employee/vendors/documents)

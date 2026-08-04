@@ -11,53 +11,75 @@
   "navigation": {
     "tabs": [
       {
-        "tab": "Getting Started",
+        "tab": "Employee Guide",
         "groups": [
           {
-            "group": "Overview",
+            "group": "Home",
             "pages": [
-              "introduction",
-              "getting-started/account-setup",
-              "getting-started/portal-overview"
+              "home"
             ]
           },
           {
-            "group": "Vendor Onboarding",
+            "group": "Getting Started",
             "pages": [
-              "onboarding/start-onboarding",
-              "onboarding/company-information",
-              "onboarding/contacts",
-              "onboarding/addresses",
-              "onboarding/submit-review"
-            ]
-          }
-        ]
-      },
-      {
-        "tab": "Managing Your Account",
-        "groups": [
-          {
-            "group": "Company Profile",
-            "pages": [
-              "account/edit-company-information",
-              "account/manage-contacts",
-              "account/manage-addresses"
+              "employee/getting-started/login",
+              "employee/getting-started/dashboard",
+              "employee/getting-started/roles-and-permissions"
             ]
           },
           {
-            "group": "Product Onboarding",
+            "group": "Vendor Management",
             "pages": [
-              "products/overview",
-              "products/hardgoods-onboarding",
-              "products/softgoods-onboarding",
-              "products/product-status"
+              "employee/vendors/vendor-list",
+              "employee/vendors/vendor-details-overview",
+              "employee/vendors/company-profile",
+              "employee/vendors/contacts",
+              "employee/vendors/addresses",
+              "employee/vendors/order-details",
+              "employee/vendors/payment-terms",
+              "employee/vendors/rebates",
+              "employee/vendors/defective-and-new-stores",
+              "employee/vendors/special-orders",
+              "employee/vendors/marketing-coop-map-discounts",
+              "employee/vendors/documents",
+              "employee/vendors/notify-and-deactivate",
+              "employee/vendors/onboarding-a-new-vendor"
             ]
           },
           {
-            "group": "Help",
+            "group": "Hardgoods (PPL)",
             "pages": [
-              "help/faq",
-              "help/troubleshooting"
+              "employee/hardgoods/portal-overview",
+              "employee/hardgoods/start-a-new-ppl",
+              "employee/hardgoods/order-details-page",
+              "employee/hardgoods/vendor-collection",
+              "employee/hardgoods/specialist-qa",
+              "employee/hardgoods/buyer-collection",
+              "employee/hardgoods/import-to-dynamics",
+              "employee/hardgoods/stocking-table",
+              "employee/hardgoods/completion-and-reopening",
+              "employee/hardgoods/status-reference"
+            ]
+          },
+          {
+            "group": "Softgoods",
+            "pages": [
+              "employee/softgoods/portal-overview",
+              "employee/softgoods/start-a-new-order",
+              "employee/softgoods/order-details-page",
+              "employee/softgoods/vendor-collection",
+              "employee/softgoods/employee-qa",
+              "employee/softgoods/import-to-pimberly",
+              "employee/softgoods/completion",
+              "employee/softgoods/status-reference"
+            ]
+          },
+          {
+            "group": "Management Tools",
+            "pages": [
+              "employee/management/map-holiday-manager",
+              "employee/management/helpful-links",
+              "employee/management/notifications-inbox"
             ]
           }
         ]
@@ -68,7 +90,7 @@
     "primary": {
       "type": "button",
       "label": "Vendor Portal",
-      "href": "https://vendors.murdochs.com"
+      "href": "https://mvp.murdochs.com"
     }
   },
   "footer": {

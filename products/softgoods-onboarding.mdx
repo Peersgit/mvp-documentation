@@ -6,6 +6,10 @@ description: "A step-by-step guide to submitting apparel, footwear, and textile 
 
 Softgoods are apparel, footwear, and textile products — clothing, boots, hats, workwear, socks, and related wearable items. Because softgoods come in multiple sizes and colors, the submission form includes fields specific to variants that do not appear in the hardgoods workflow. This guide walks you through every field on the softgoods submission form and explains how to handle size and color combinations correctly.
 
+<Warning>
+  Fields marked with an asterisk (\*) on the submission form are required. Your product cannot be submitted for review until all required fields — including at least one size/color variant with a UPC — are complete. You can save a draft at any time and return to finish later.
+</Warning>
+
 ## Submission walkthrough
 
 <Steps>
@@ -15,15 +19,15 @@ Softgoods are apparel, footwear, and textile products — clothing, boots, hats,
   <Step title="Enter product identification">
     Fill in the top-level product information that applies across all sizes and colors.
 
-    <ParamField body="Product Name *" type="string">
+    <ParamField path="product_name" type="string" required>
       The full, customer-facing name of the product as it should appear in the Murdoch's catalog. Include brand, style name or number, and any key descriptors (e.g., *Wrangler Men's Cowboy Cut Original Fit Jean*).
     </ParamField>
 
-    <ParamField body="Product Description *" type="string">
+    <ParamField path="product_description" type="string" required>
       A complete description of the product, its features, fabric feel, and intended use. Write for a customer who has not seen or touched the item before.
     </ParamField>
 
-    <ParamField body="SKU / Style Number *" type="string">
+    <ParamField path="sku_style_number" type="string" required>
       Your internal style number or root SKU that identifies this product line. Individual size/color variants will each carry their own UPC, but this style number ties them all together.
     </ParamField>
   </Step>
@@ -39,26 +43,26 @@ Softgoods are apparel, footwear, and textile products — clothing, boots, hats,
     - Accessories
     - Other
 
-    <ParamField body="Product Category *" type="string">
+    <ParamField path="product_category" type="string" required>
       Select the category that most closely matches your product. If a product spans multiple categories (e.g., a kids' boot), choose the primary category and note additional details in the product description.
     </ParamField>
   </Step>
   <Step title="Enter pricing and order details">
     Provide the commercial terms Murdoch's needs to price and order your product.
 
-    <ParamField body="Retail Price (MSRP) *" type="number">
+    <ParamField path="retail_price_msrp" type="number" required>
       Your suggested retail price in USD. This is the price at which you recommend Murdoch's sell the product to end customers. Enter a single price that applies across the size run; if pricing varies by size, contact your Murdoch's representative.
     </ParamField>
 
-    <ParamField body="Wholesale Cost *" type="number">
+    <ParamField path="wholesale_cost" type="number" required>
       The cost per unit at which you sell this product to Murdoch's, in USD.
     </ParamField>
 
-    <ParamField body="Case Pack Quantity *" type="integer">
+    <ParamField path="case_pack_quantity" type="integer" required>
       The number of individual units packed in a single case. For softgoods this often represents an assorted size pack — describe the assortment in the field notes if applicable.
     </ParamField>
 
-    <ParamField body="Minimum Order Quantity (MOQ) *" type="integer">
+    <ParamField path="minimum_order_quantity" type="integer" required>
       The minimum number of units Murdoch's must order per purchase order. Enter the smallest quantity you are willing to ship.
     </ParamField>
   </Step>
@@ -69,33 +73,33 @@ Softgoods are apparel, footwear, and textile products — clothing, boots, hats,
       Every size/color combination must have a unique UPC. For example, if you offer a shirt in Small, Medium, and Large across two colors, that is six variants — and six UPCs. Have your UPC list ready before you start this step. You can add variants one at a time or paste a prepared list if the portal provides that option for your account.
     </Tip>
 
-    <ParamField body="Available Sizes *" type="string">
+    <ParamField path="available_sizes" type="string" required>
       Enter the complete size run for this product. Use standard size labels as appropriate for the category:
       - **Apparel**: XS, S, M, L, XL, XXL, or numeric (e.g., 28×30, 32×32)
       - **Footwear**: Numeric sizes with width codes where applicable (e.g., 9D, 10EE)
       - **Kids'**: Numeric or age-based sizes (e.g., 4T, 5/6, 7/8)
     </ParamField>
 
-    <ParamField body="Available Colors *" type="string">
+    <ParamField path="available_colors" type="string" required>
       List each color offered. Include both the color name as it will appear to customers (e.g., *Saddle Brown*) and your internal color code (e.g., *SDB*). Separate multiple colors with commas or add them as individual rows.
     </ParamField>
 
-    <ParamField body="UPC / Barcode (per variant) *" type="string">
+    <ParamField path="upc_barcode_per_variant" type="string" required>
       Enter the UPC for each size/color combination. Each variant must have a unique, valid UPC or EAN. Do not reuse UPCs across different variants.
     </ParamField>
   </Step>
   <Step title="Enter fabric and care information">
     Provide the material and care details that appear on the product's hang tag and care label.
 
-    <ParamField body="Fabric / Material Composition *" type="string">
+    <ParamField path="fabric_material_composition" type="string" required>
       List all materials and their percentages, exactly as they appear on the garment's care label (e.g., *60% Cotton, 40% Polyester*). If the product uses different materials for shell and lining, provide both.
     </ParamField>
 
-    <ParamField body="Care Instructions *" type="string">
+    <ParamField path="care_instructions" type="string" required>
       Enter washing, drying, and ironing instructions as printed on the care label (e.g., *Machine wash cold, tumble dry low, do not bleach*). You may also use standard ASTM care symbols — list both the symbol code and the plain-text equivalent.
     </ParamField>
 
-    <ParamField body="Country of Origin *" type="string">
+    <ParamField path="country_of_origin" type="string" required>
       The country where the product is manufactured or assembled. Enter the full country name (e.g., *United States*, *Mexico*, *Bangladesh*).
     </ParamField>
   </Step>
@@ -106,7 +110,7 @@ Softgoods are apparel, footwear, and textile products — clothing, boots, hats,
       Provide at least one image for **each available color**. A front and back shot for each colorway is strongly recommended. Accepted formats are **JPG** and **PNG**, with a maximum file size of **10 MB per image**. When uploading, label each image with the corresponding color code so the Murdoch's team can match images to variants accurately.
     </Tip>
 
-    <ParamField body="Product Images *" type="file">
+    <ParamField path="product_images" type="file" required>
       Upload product images for each color offered. Click **Upload Image** to add files. You can add multiple images per color — use the color-tagging option to associate each image with the correct variant.
     </ParamField>
   </Step>

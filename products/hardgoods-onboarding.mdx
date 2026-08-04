@@ -19,19 +19,19 @@ Hardgoods are physical, non-apparel products — think hand tools, livestock equ
   <Step title="Enter product identification">
     Fill in the core identification fields that distinguish your product in Murdoch's system.
 
-    <ParamField body="Product Name *" type="string">
+    <ParamField path="product_name" type="string" required>
       The full, customer-facing name of the product. Use the name as it should appear in the Murdoch's catalog — include brand, model, and key descriptors (e.g., *Acme Heavy-Duty 6-Inch Bolt Cutter*).
     </ParamField>
 
-    <ParamField body="Product Description *" type="string">
+    <ParamField path="product_description" type="string" required>
       A clear, complete description of the product, its features, and its intended use. Write for a customer who has never seen the item before.
     </ParamField>
 
-    <ParamField body="UPC / Barcode *" type="string">
+    <ParamField path="upc_barcode" type="string" required>
       The Universal Product Code (UPC) or EAN barcode for the item. Each unique product must have its own UPC. Do not share UPCs across different products.
     </ParamField>
 
-    <ParamField body="SKU / Item Number *" type="string">
+    <ParamField path="sku_item_number" type="string" required>
       Your internal item number or SKU for this product. Murdoch's uses this to reference your catalog when placing purchase orders.
     </ParamField>
   </Step>
@@ -48,49 +48,49 @@ Hardgoods are physical, non-apparel products — think hand tools, livestock equ
     - Pest Control
     - Other
 
-    <ParamField body="Product Category *" type="string">
+    <ParamField path="product_category" type="string" required>
       Select the category that most closely matches your product. If you are unsure which category to use, contact your Murdoch's representative for guidance.
     </ParamField>
   </Step>
   <Step title="Enter pricing and order details">
     Provide the commercial terms Murdoch's needs to price and order your product.
 
-    <ParamField body="Retail Price (MSRP) *" type="number">
+    <ParamField path="retail_price_msrp" type="number" required>
       Your suggested retail price in USD. This is the price at which you recommend Murdoch's sell the product to end customers.
     </ParamField>
 
-    <ParamField body="Wholesale Cost *" type="number">
+    <ParamField path="wholesale_cost" type="number" required>
       The cost per unit at which you sell this product to Murdoch's, in USD.
     </ParamField>
 
-    <ParamField body="Case Pack Quantity *" type="integer">
+    <ParamField path="case_pack_quantity" type="integer" required>
       The number of individual units packed in a single case. For example, if each case contains 12 units, enter *12*.
     </ParamField>
 
-    <ParamField body="Minimum Order Quantity (MOQ) *" type="integer">
+    <ParamField path="minimum_order_quantity" type="integer" required>
       The minimum number of units Murdoch's must order per purchase order. Enter the smallest quantity you are willing to ship.
     </ParamField>
   </Step>
   <Step title="Enter shipping and logistics details">
     Murdoch's uses these fields to plan receiving, storage, and fulfillment.
 
-    <ParamField body="Product Length (inches) *" type="number">
+    <ParamField path="product_length_inches" type="number" required>
       The length of the finished, packaged product in inches.
     </ParamField>
 
-    <ParamField body="Product Width (inches) *" type="number">
+    <ParamField path="product_width_inches" type="number" required>
       The width of the finished, packaged product in inches.
     </ParamField>
 
-    <ParamField body="Product Height (inches) *" type="number">
+    <ParamField path="product_height_inches" type="number" required>
       The height of the finished, packaged product in inches.
     </ParamField>
 
-    <ParamField body="Product Weight (lbs) *" type="number">
+    <ParamField path="product_weight_lbs" type="number" required>
       The weight of the packaged product in pounds, as it would ship to Murdoch's.
     </ParamField>
 
-    <ParamField body="Country of Origin *" type="string">
+    <ParamField path="country_of_origin" type="string" required>
       The country where the product is manufactured or assembled. Enter the full country name (e.g., *United States*, *Mexico*, *China*).
     </ParamField>
   </Step>
@@ -101,14 +101,14 @@ Hardgoods are physical, non-apparel products — think hand tools, livestock equ
       Upload images with a clean white or neutral background. Provide multiple angles when possible — front, back, and any detail shots. Accepted formats are **JPG** and **PNG**, with a maximum file size of **10 MB per image**. Images that do not meet these requirements will be rejected during review, which may delay your submission.
     </Tip>
 
-    <ParamField body="Product Images *" type="file">
+    <ParamField path="product_images" type="file" required>
       Upload one or more images of the product. At least one image is required. Click **Upload Image** to add files from your device. You can add additional images by clicking **Upload Image** again.
     </ParamField>
   </Step>
   <Step title="Add certifications and compliance information (if applicable)">
     If your product carries any third-party certifications or must meet regulatory requirements, enter that information here.
 
-    <ParamField body="Certifications / Compliance" type="string">
+    <ParamField path="certifications_compliance" type="string">
       List any applicable certifications or compliance standards, such as UL Listed, USDA Certified Organic, EPA Registered, or CARB Compliant. This field is optional but strongly recommended for products where safety or regulatory approval is relevant.
     </ParamField>
   </Step>

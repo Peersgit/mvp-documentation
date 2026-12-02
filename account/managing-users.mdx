@@ -1,0 +1,85 @@
+---
+title: "Add and manage users"
+description: "Give other people at your company access to the Vendor Platform."
+---
+
+Anyone who needs to sign in to the Vendor Platform for your company needs their own user account. Vendor admins can invite people in two ways.
+
+<Warning>
+  A person must be listed in [Contacts & Representatives](/company-information/contacts-and-representatives) before you can invite them. If they aren't listed yet, add them there first.
+</Warning>
+
+## User roles
+
+| Role | What they can do |
+| --- | --- |
+| **Admin** | Edit company information, request edit access, and manage users. |
+| **Basic** | View company information and work on product requests. They can't change company information or manage users. |
+
+Your primary contact is always an admin.
+
+## From Vendor Settings
+
+<Steps>
+  <Step title="Open Vendor Settings">
+    On your [portal](/portal/overview), click <Icon icon="gear" /> in the top right. The **Users** tab lists everyone with access and their status.
+
+    {/* SCREENSHOT: images/users/settings-users.png — Vendor Settings Users list with Active, MFA set up, and Invited users */}
+    <Frame caption="Vendor Settings">
+      <img src="/images/users/settings-users.png" alt="The Users list in Vendor Settings" />
+    </Frame>
+  </Step>
+  <Step title="Click +">
+    Click <Icon icon="plus" /> next to **Users**. The **Invite a Contact** dialog lists every contact who doesn't have an account yet.
+  </Step>
+  <Step title="Choose the contact and permissions">
+    Select the contact. Under **Permissions**, choose **Basic** or **Admin**, then click **Send Invite**.
+
+    {/* SCREENSHOT: images/users/settings-invite.png — Invite a Contact dialog with a contact selected */}
+    <Frame caption="Invite a contact">
+      <img src="/images/users/settings-invite.png" alt="The Invite a Contact dialog" />
+    </Frame>
+  </Step>
+</Steps>
+
+The person gets an email invite right away and shows as **Invited** until they [accept it](/getting-started/accept-your-invite).
+
+<Note>
+  The **+** button turns on after Murdoch's approves your account.
+</Note>
+
+## From Contacts & Representatives
+
+<Steps>
+  <Step title="Open the contact">
+    Open [Contacts & Representatives](/company-information/contacts-and-representatives) and select the contact. If the section is locked, [request edit access](/company-information/unlocking-sections) first.
+  </Step>
+  <Step title="Check Give access to this site">
+    Check **Give access to this site** on the contact, then click **Save Changes**.
+
+    {/* SCREENSHOT: images/users/contacts-grant-access.png — contact card with "Give access to this site" checkbox */}
+    <Frame caption="Give a contact access">
+      <img src="/images/users/contacts-grant-access.png" alt="The Give access to this site checkbox on a contact" />
+    </Frame>
+  </Step>
+</Steps>
+
+This does the same thing as inviting from Vendor Settings. The invite email goes out after Murdoch's reviews your contact changes.
+
+## Manage existing users
+
+From the **Users** tab in Vendor Settings:
+
+- **Change permissions**: choose **Basic** or **Admin** in the user's permissions list. You can't change your own.
+- **Remove access**: click **Remove access** on the user. They can no longer open your company's account, but their contact record stays. Click **Restore access** to undo it.
+
+### Resend or cancel an invite
+
+For users who haven't accepted yet:
+
+- **Resend invite** sends a new link. The old link stops working.
+- **Revoke invite link** cancels the link. You can resend it later.
+
+<Note>
+  Every company needs at least one admin. Make someone else an admin before removing the last one.
+</Note>

@@ -1,87 +1,65 @@
 {
   "$schema": "https://mintlify.com/docs.json",
   "theme": "almond",
-  "name": "Murdoch's Vendor Portal",
+  "name": "Murdoch's Vendor Platform",
   "colors": {
     "primary": "#ef7025",
     "light": "#eec9bc",
     "dark": "#4fa1ab"
   },
   "favicon": "/favicon.svg",
+  "logo": {
+    "light": "/logo/light.svg",
+    "dark": "/logo/dark.svg"
+  },
   "navigation": {
-    "tabs": [
+    "groups": [
       {
-        "tab": "Employee Guide",
-        "groups": [
-          {
-            "group": "Home",
-            "pages": [
-              "home"
-            ]
-          },
-          {
-            "group": "Getting Started",
-            "pages": [
-              "employee/getting-started/login",
-              "employee/getting-started/dashboard",
-              "employee/getting-started/roles-and-permissions"
-            ]
-          },
-          {
-            "group": "Vendor Management",
-            "pages": [
-              "employee/vendors/vendor-list",
-              "employee/vendors/vendor-details-overview",
-              "employee/vendors/company-profile",
-              "employee/vendors/contacts",
-              "employee/vendors/addresses",
-              "employee/vendors/order-details",
-              "employee/vendors/payment-terms",
-              "employee/vendors/rebates",
-              "employee/vendors/defective-and-new-stores",
-              "employee/vendors/special-orders",
-              "employee/vendors/marketing-coop-map-discounts",
-              "employee/vendors/documents",
-              "employee/vendors/notify-and-deactivate",
-              "employee/vendors/onboarding-a-new-vendor"
-            ]
-          },
-          {
-            "group": "Hardgoods (PPL)",
-            "pages": [
-              "employee/hardgoods/portal-overview",
-              "employee/hardgoods/start-a-new-ppl",
-              "employee/hardgoods/order-details-page",
-              "employee/hardgoods/vendor-collection",
-              "employee/hardgoods/specialist-qa",
-              "employee/hardgoods/buyer-collection",
-              "employee/hardgoods/import-to-dynamics",
-              "employee/hardgoods/stocking-table",
-              "employee/hardgoods/completion-and-reopening",
-              "employee/hardgoods/status-reference"
-            ]
-          },
-          {
-            "group": "Softgoods",
-            "pages": [
-              "employee/softgoods/portal-overview",
-              "employee/softgoods/start-a-new-order",
-              "employee/softgoods/order-details-page",
-              "employee/softgoods/vendor-collection",
-              "employee/softgoods/employee-qa",
-              "employee/softgoods/import-to-pimberly",
-              "employee/softgoods/completion",
-              "employee/softgoods/status-reference"
-            ]
-          },
-          {
-            "group": "Management Tools",
-            "pages": [
-              "employee/management/map-holiday-manager",
-              "employee/management/helpful-links",
-              "employee/management/notifications-inbox"
-            ]
-          }
+        "group": "Get started",
+        "pages": [
+          "index",
+          "getting-started/accept-your-invite",
+          "getting-started/sign-in",
+          "getting-started/onboarding"
+        ]
+      },
+      {
+        "group": "Your vendor portal",
+        "pages": [
+          "portal/overview",
+          "portal/notifications",
+          "portal/resources"
+        ]
+      },
+      {
+        "group": "Company information",
+        "pages": [
+          "company-information/company-profile",
+          "company-information/locations-and-addresses",
+          "company-information/terms-and-agreements",
+          "company-information/marketing-and-promotions",
+          "company-information/contacts-and-representatives",
+          "company-information/required-documents"
+        ]
+      },
+      {
+        "group": "Keeping your information current",
+        "pages": [
+          "company-information/update-requests",
+          "company-information/unlocking-sections"
+        ]
+      },
+      {
+        "group": "Products",
+        "pages": [
+          "products/new-product-setup",
+          "products/proposed-product-listings"
+        ]
+      },
+      {
+        "group": "Your account",
+        "pages": [
+          "account/managing-users"
         ]
       }
     ]
@@ -89,13 +67,8 @@
   "navbar": {
     "primary": {
       "type": "button",
-      "label": "Vendor Portal",
+      "label": "Open Vendor Platform",
       "href": "https://mvp.murdochs.com"
-    }
-  },
-  "footer": {
-    "socials": {
-      "x": "https://x.com/murdochsranch"
     }
   }
 }

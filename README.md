@@ -16,7 +16,7 @@ Check for broken links with `mint broken-links`.
 | Path | Contents |
 | --- | --- |
 | `index.mdx` | Welcome page |
-| `getting-started/` | Accepting an invite, signing in, onboarding |
+| `getting-started/` | Accepting an invite, signing in, onboarding (new and existing vendors) |
 | `portal/` | Portal overview, notifications, resources |
 | `company-information/` | Each company information section, update requests, unlocking sections |
 | `products/` | New Product Setup and Proposed Product Listings |

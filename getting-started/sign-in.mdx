@@ -1,6 +1,6 @@
 ---
 title: "Sign in"
-description: "Sign in with your password and verification code, or reset a forgotten password."
+description: "Sign in with your password and an emailed code, use a passkey, or reset a forgotten password."
 ---
 
 ## Sign in
@@ -14,19 +14,39 @@ description: "Sign in with your password and verification code, or reset a forgo
       <img src="/images/getting-started/sign-in.png" alt="The Vendor Platform login page" />
     </Frame>
   </Step>
-  <Step title="Enter your verification code">
-    Open your authenticator app and enter the current 6-digit code, then click **Sign In**. If you set up a passkey, click **Use a passkey or security key** instead.
+  <Step title="Enter the code from your email">
+    The first time you sign in on a computer, the platform emails you a 6-digit sign-in code. Enter it in **Sign-in Code** and click **Sign In**. The code expires after 10 minutes.
 
-    {/* SCREENSHOT: images/getting-started/mfa-code.png — two-factor code page with a code entered */}
-    <Frame caption="Enter the code from your authenticator app">
-      <img src="/images/getting-started/mfa-code.png" alt="The verification code page" />
+    {/* SCREENSHOT: images/getting-started/login-code.png — Check Your Email page with a sign-in code entered */}
+    <Frame caption="Enter the code from your email">
+      <img src="/images/getting-started/login-code.png" alt="The Check Your Email page with the Sign-in Code field" />
+    </Frame>
+
+    <Tip>
+      Didn't get the email? Check your spam or junk folder, or click **Send a new code**.
+    </Tip>
+  </Step>
+  <Step title="Choose whether to trust this computer">
+    If this is your own computer, click **Trust this computer**. You won't need a sign-in code on it for 30 days. On a shared or public computer, click **Don't trust — this is a shared computer**.
+
+    {/* SCREENSHOT: images/getting-started/trust-computer.png — Trust This Computer? page */}
+    <Frame caption="Trust your own computer to skip the code next time">
+      <img src="/images/getting-started/trust-computer.png" alt="The Trust This Computer page" />
     </Frame>
   </Step>
 </Steps>
 
 <Note>
-  Lost your phone? Enter one of your recovery codes in place of the 6-digit code.
+  When you trust a computer, Murdoch's emails you a security alert. If you didn't trust a computer yourself, change your password and contact Murdoch's IT right away.
 </Note>
+
+After you sign in, you stay signed in for up to 10 hours, even if you close your browser.
+
+## Sign in with a passkey
+
+If you added a [passkey](#add-a-passkey), you can skip the emailed code. On the login page, click **Sign in with a passkey** and confirm with Face ID, your fingerprint, Windows Hello, or your security key.
+
+You can also sign in with your email and password. The platform then asks for your passkey instead of emailing a code. If you don't have your passkey with you, enter one of your recovery codes instead.
 
 ## Reset a forgotten password
 
@@ -43,10 +63,44 @@ description: "Sign in with your password and verification code, or reset a forgo
     Open the email and click the reset link within 5 minutes. Enter your new password twice and click **Reset Password**.
   </Step>
   <Step title="Sign in again">
-    Sign in with your new password. You still need your verification code.
+    Sign in with your new password. You may be asked for an emailed sign-in code again.
   </Step>
 </Steps>
 
+## Can't sign in?
+
+If you can't get into your email or you lost your passkey, click **Can't sign in?** on the login page. Murdoch's IT can restore your access. They call you back at the mobile number on file to confirm it's you.
+
+{/* SCREENSHOT: images/getting-started/contact-it.png — Can't Sign In? page */}
+<Frame caption="Get help from Murdoch's IT">
+  <img src="/images/getting-started/contact-it.png" alt="The Can't Sign In page" />
+</Frame>
+
 ## Manage your security settings
 
-Open the site menu and choose **Account Details** under **Account** to change your password, update your mobile number, or add and remove two-factor authentication methods.
+Open the site menu and choose **Account Details** under **Account**. From there you can:
+
+- Change your password or update your mobile number.
+- See where you're signed in and sign out other devices under **Signed-in Sessions**.
+- Stop trusting every computer under **Trusted Computers**. Enter your current password and click **Forget all**. Every computer then asks for a sign-in code again, and your other devices are signed out.
+
+### Add a passkey
+
+Passkeys are optional. A passkey lets you sign in with Face ID, your fingerprint, Windows Hello, or a security key instead of an emailed code.
+
+<Steps>
+  <Step title="Open Passkeys">
+    In **Account Details**, click **Add** next to **Passkeys (optional)**.
+
+    {/* SCREENSHOT: images/getting-started/passkeys.png — Passkeys (Optional) page with no passkey added */}
+    <Frame caption="Passkeys are optional">
+      <img src="/images/getting-started/passkeys.png" alt="The Passkeys page" />
+    </Frame>
+  </Step>
+  <Step title="Add your passkey">
+    Click **Add** and follow your device's prompts.
+  </Step>
+  <Step title="Save your recovery codes">
+    After you add a passkey, the platform gives you **Recovery Codes**. Each code signs you in once if you lose your passkey. Download them or store them somewhere safe, like a password manager.
+  </Step>
+</Steps>

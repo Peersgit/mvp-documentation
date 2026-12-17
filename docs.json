@@ -68,6 +68,12 @@
         "pages": [
           "issues/report-an-issue"
         ]
+      },
+      {
+        "group": "Q&A",
+        "pages": [
+          "faq/onboarding"
+        ]
       }
     ]
   },

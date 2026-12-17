@@ -7,10 +7,10 @@
     "light": "#eec9bc",
     "dark": "#4fa1ab"
   },
-  "favicon": "/favicon.svg",
+  "favicon": "/favicon.ico",
   "logo": {
-    "light": "/logo/light.svg",
-    "dark": "/logo/dark.svg"
+    "light": "/logo/light.png",
+    "dark": "/logo/dark.png"
   },
   "navigation": {
     "groups": [
@@ -61,6 +61,12 @@
         "group": "Your account",
         "pages": [
           "account/managing-users"
+        ]
+      },
+      {
+        "group": "Issues",
+        "pages": [
+          "issues/report-an-issue"
         ]
       }
     ]

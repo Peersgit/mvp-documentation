@@ -21,6 +21,7 @@ Check for broken links with `mint broken-links`.
 | `company-information/` | Each company information section, update requests, unlocking sections |
 | `products/` | New Product Setup and Proposed Product Listings |
 | `account/` | Adding and managing users |
+| `issues/` | Reporting a problem with the platform |
 | `images/` | Screenshots, grouped by section |
 
 ## Screenshots

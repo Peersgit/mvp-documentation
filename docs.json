@@ -3,9 +3,9 @@
   "theme": "almond",
   "name": "Murdoch's Vendor Platform",
   "colors": {
-    "primary": "#ef7025",
-    "light": "#eec9bc",
-    "dark": "#4fa1ab"
+    "primary": "#7a2812",
+    "light": "#e08a6e",
+    "dark": "#7a2812"
   },
   "favicon": "/favicon.ico",
   "logo": {
@@ -70,13 +70,19 @@
         ]
       },
       {
-        "group": "Q&A",
+        "group": "FAQ",
         "pages": [
-          "faq/onboarding"
+          "faq/qa"
         ]
       }
     ]
   },
+  "redirects": [
+    {
+      "source": "/faq/onboarding",
+      "destination": "/faq/qa"
+    }
+  ],
   "navbar": {
     "primary": {
       "type": "button",

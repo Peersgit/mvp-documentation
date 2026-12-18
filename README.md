@@ -19,9 +19,10 @@ Check for broken links with `mint broken-links`.
 | `getting-started/` | Accepting an invite, signing in, onboarding (new and existing vendors) |
 | `portal/` | Portal overview, notifications, resources |
 | `company-information/` | Each company information section, update requests, unlocking sections |
-| `products/` | New Product Setup and Proposed Product Listings |
+| `products/` | New Item Setup (NIS) and Product Images & Content (PIC) |
 | `account/` | Adding and managing users |
 | `issues/` | Reporting a problem with the platform |
+| `faq/` | Q&A for common vendor questions |
 | `images/` | Screenshots, grouped by section |
 
 ## Screenshots

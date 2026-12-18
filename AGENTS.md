@@ -10,7 +10,7 @@
 
 - "Vendor Platform" or "the platform" for the site. "Murdoch's" for the company.
 - "Vendor portal" or "your portal" for the vendor home page.
-- Use the exact UI labels: **Company Profile**, **Locations & Addresses**, **Terms & Agreements**, **Marketing & Promotions**, **Contacts & Representatives**, **Required Documents**, **New Product Setup**, **Proposed Product Listings (PPL)**, **Request Edit Access**, **Give access to this site**.
+- Use the exact UI labels: **Company Profile**, **Locations & Addresses**, **Terms & Agreements**, **Marketing & Promotions**, **Contacts & Representatives**, **Required Documents**, **New Item Setup (NIS)**, **Product Images & Content (PIC)**, **Request Edit Access**, **Give access to this site**.
 - "Vendor admin" and "basic user" for the two vendor roles.
 
 ## Style

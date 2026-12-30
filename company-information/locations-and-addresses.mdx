@@ -3,27 +3,88 @@ title: "Locations & Addresses"
 description: "Where Murdoch's sends payments, where you ship from, and where defective products go."
 ---
 
-**Locations & Addresses** lists every address Murdoch's needs to do business with you.
+**Locations & Addresses** lists every address Murdoch's needs to do business with you. Enter each location once, then mark what it is used for.
 
-{/* SCREENSHOT: images/company-information/locations-and-addresses.png — Locations & Addresses edit page, all addresses filled */}
+{/* SCREENSHOT: images/company-information/locations-and-addresses.png — Locations & Addresses locked page, address table with uses selected */}
 <Frame caption="Locations & Addresses">
   <img src="/images/company-information/locations-and-addresses.png" alt="The Locations & Addresses section" />
 </Frame>
 
-## Required addresses
+## Required uses
 
-Every vendor needs these three addresses, regardless of payment method or defective policy:
+Every vendor needs these three uses, regardless of payment method or defective policy:
 
-- **Payment Remittance**: where Murdoch's sends payments.
-- **Ship From**: where your orders ship from.
-- **Defective Return Address**: where defective products are returned. This is required regardless of your [defective policy](/company-information/terms-and-agreements#defectives).
+- **Payment remittance**: where Murdoch's sends payments. Choose exactly one address.
+- **Ship from**: where your orders ship from. Choose at least one address, and up to three.
+- **Defective return**: where defective products are returned. Choose exactly one address. This is required regardless of your [defective policy](/company-information/terms-and-agreements#defectives).
 
-Each address needs a company name, street address, city, state, ZIP, and country. If an address matches your corporate office, check **Same address as company** instead of typing it again.
+One address can have more than one use. Your **Corporate Office / HQ** address is always the first row. You can use it for any of these, but you change that address in [Company Profile](/company-information/company-profile).
 
-## Additional shipping locations
+<Note>
+  A remittance address is required for all vendors but is not used for Midstates Central-Bill Vendors. Payments will continue through Midstates.
+</Note>
 
-If you ship from more than one warehouse, click **Add Shipping Address** to add another location. Click <Icon icon="trash" /> to remove one.
+## Read the address table
+
+Each row is one address. The columns on the right show its uses:
+
+| Column | How to choose |
+| --- | --- |
+| **Payment remittance** | Select the radio button for the one payment address. |
+| **Ship from** | Check the box for each shipping address. Ship-from addresses are numbered from top to bottom. |
+| **Defective return** | Select the radio button for the one returns address. |
+
+The **Status** row at the bottom shows whether each use is set. If a use is missing, its controls turn red.
+
+When the section is locked, click **View** on a row to see that address. When you can edit, click **Edit** or **Delete**.
+
+{/* SCREENSHOT: images/company-information/locations-addresses-edit.png — onboarding Locations & Addresses table, uses selected, Add ship-from address 3 */}
+<Frame caption="Mark what each address is used for">
+  <img src="/images/company-information/locations-addresses-edit.png" alt="The Locations & Addresses table with payment, shipping, and returns uses selected" />
+</Frame>
+
+## Set your addresses
+
+<Steps>
+  <Step title="Review the list">
+    Check each address already on the table. Your corporate office is listed first. If Murdoch's already had addresses on file, they appear here too.
+  </Step>
+  <Step title="Choose the uses">
+    Select one **Payment remittance** address, at least one **Ship from** address, and one **Defective return** address. Use the same row for more than one use when that is accurate.
+  </Step>
+  <Step title="Add an address that is not listed">
+    Click **Add an address**. After you already have a ship-from address, the button reads **Add ship-from address** and the next number, such as **Add ship-from address 3**.
+
+    If **Payment remittance** or **Defective return** is still missing, the Status row also shows **or enter a new one**.
+  </Step>
+  <Step title="Fill in the address and click Done">
+    Enter the company name, street address, city, state or province, and country. **Apt / Unit** and **ZIP** are optional. Start typing the street address and pick a suggestion to fill in the rest. Click **Done**.
+
+    {/* SCREENSHOT: images/company-information/locations-addresses-form.png — Edit address form for Ship from 1, filled */}
+    <Frame caption="Edit an address">
+      <img src="/images/company-information/locations-addresses-form.png" alt="The Edit address form for a ship-from address" />
+    </Frame>
+  </Step>
+  <Step title="Add more shipping locations if you need them">
+    Repeat **Add ship-from address** for each extra warehouse, up to three ship-from addresses. A new extra shipping address starts as ship-from only. To drop it, click **Delete**. Click **Undo** if you deleted the wrong row.
+
+    {/* SCREENSHOT: images/company-information/locations-addresses-new.png — New address form for Ship from 3, filled */}
+    <Frame caption="Add another ship-from address">
+      <img src="/images/company-information/locations-addresses-new.png" alt="The New address form for an additional ship-from address" />
+    </Frame>
+  </Step>
+</Steps>
 
 <Tip>
   Start typing a street address and pick a suggestion to fill in the rest of the address for you.
 </Tip>
+
+## Combined addresses
+
+If the same location was entered more than once, the platform combines those rows. Check the combined addresses, then save.
+
+An address with no use is marked **Not used for anything yet**. Give it a use, or delete it.
+
+## Save your changes
+
+During onboarding, click **Next** to continue, or **Save** and **Save & Continue Later** to finish later. After the section is unlocked, click **Save Changes**. The section locks again when you save.
